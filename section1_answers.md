@@ -13,17 +13,17 @@
     <img src="./Images-1/2.png" width="100%" height="100%" alt="Poor net connection"/>
 </p>
 
-### 0.3 Add the remote repository link.
+### 0.3 Create a ssh-gen key.
 <p align="center">
     <img src="./Images-1/3.png" width="100%" height="100%" alt="Poor net connection"/>
 </p>
 
-### 0.4 Added README.md file to the main branch and then pushed the main branch to remote repository.
+### 0.4 Add a .pub key to the github.
 <p align="center">
     <img src="./Images-1/4.png" width="100%" height="100%" alt="Poor net connection"/>
 </p>
 
-### 0.5 Create a branch for section - 1.
+### 0.5 Add a remote repository and push the main branch to origin.
 <p align="center">
     <img src="./Images-1/5.png" width="100%" height="100%" alt="Poor net connection"/>
 </p>
