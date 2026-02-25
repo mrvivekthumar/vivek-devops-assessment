@@ -1,0 +1,33 @@
+
+===== Log Report =====
+
+Total Lines      :50
+
+INFO             :21
+
+WARNING          :18
+
+ERROR            :11
+
+Unique Errors    
+
+- Request received from 192.168.1.1
+
+- Permission denied: Access level 2
+
+- Memory limit exceeded
+
+- Gateway Timeout (504)
+
+- Request received from 192.168.1.42
+
+- Request received from 10.0.0.101
+
+- Database connection timeout
+
+- Connection reset by peer
+
+- Request received from 172.16.254.1
+
+- Request received from 10.0.0.5
+
