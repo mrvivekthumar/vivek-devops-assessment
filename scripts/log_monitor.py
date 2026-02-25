@@ -3,6 +3,7 @@ import random
 import time
 import sys
 import os
+import subprocess
 
 if len(sys.argv) < 2:
     print("ERROR: Please provide a log file path.")
@@ -111,4 +112,11 @@ with open(report_path,'w+') as f:
     for msg in uniquue_message:
         f.write(f"- {msg}\n\n")
 
-
+result = subprocess.run(["systemctl","is-active" , "nginx.service"],capture_output=True, check=False, text=True)
+status = result.stdout.strip()
+with open(report_path,'a') as f:
+    if status=="active":
+        f.write(f"{'Nginx Status':<17} : Running")
+    else:
+        f.write(f"{'Nginx Status':<17} : Stopped")
+        print(f"[WARNING] Nginx is not running! Please investigate.")

@@ -3,31 +3,32 @@
 
 Total Lines      :50
 
-INFO             :21
+INFO             :22
 
-WARNING          :18
+WARNING          :14
 
-ERROR            :11
+ERROR            :14
 
 Unique Errors    
 
-- Request received from 192.168.1.1
-
-- Permission denied: Access level 2
+- Connection reset by peer
 
 - Memory limit exceeded
 
-- Gateway Timeout (504)
+- Permission denied: Access level 2
 
-- Request received from 192.168.1.42
+- Invalid API key provided
 
 - Request received from 10.0.0.101
 
-- Database connection timeout
+- Request received from 10.0.0.5
 
-- Connection reset by peer
+- Gateway Timeout (504)
 
 - Request received from 172.16.254.1
 
-- Request received from 10.0.0.5
+- Request received from 192.168.1.1
 
+- Database connection timeout
+
+Nginx Status      : Running
