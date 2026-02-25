@@ -1,0 +1,50 @@
+2026-02-25 07:00:09,183 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:09,283 |     INFO | Database connection timeout
+2026-02-25 07:00:09,384 |     INFO | Database connection timeout
+2026-02-25 07:00:09,484 |     INFO | Permission denied: Access level 2
+2026-02-25 07:00:09,584 |  WARNING | Database connection timeout
+2026-02-25 07:00:09,685 |    ERROR | Request received from 192.168.1.1
+2026-02-25 07:00:09,786 |    ERROR | Request received from 192.168.1.1
+2026-02-25 07:00:09,886 |    ERROR | Gateway Timeout (504)
+2026-02-25 07:00:09,986 |    ERROR | Request received from 10.0.0.101
+2026-02-25 07:00:10,087 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:10,187 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:10,287 |  WARNING | Database connection timeout
+2026-02-25 07:00:10,388 |    ERROR | Request received from 192.168.1.1
+2026-02-25 07:00:10,488 |     INFO | Database connection timeout
+2026-02-25 07:00:10,588 |     INFO | Request received from 192.168.1.1
+2026-02-25 07:00:10,689 |     INFO | Request received from 172.16.254.1
+2026-02-25 07:00:10,789 |     INFO | Database connection timeout
+2026-02-25 07:00:10,889 |     INFO | Request received from 172.16.254.1
+2026-02-25 07:00:10,990 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:11,090 |  WARNING | Database connection timeout
+2026-02-25 07:00:11,190 |  WARNING | Database connection timeout
+2026-02-25 07:00:11,291 |     INFO | Permission denied: Access level 2
+2026-02-25 07:00:11,391 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:11,491 |  WARNING | Request received from 10.0.0.5
+2026-02-25 07:00:11,592 |     INFO | Request received from 10.0.0.101
+2026-02-25 07:00:11,692 |     INFO | Request received from 10.0.0.101
+2026-02-25 07:00:11,792 |    ERROR | Database connection timeout
+2026-02-25 07:00:11,892 |     INFO | Request received from 192.168.1.1
+2026-02-25 07:00:11,993 |  WARNING | Permission denied: Access level 2
+2026-02-25 07:00:12,094 |    ERROR | Connection reset by peer
+2026-02-25 07:00:12,194 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:12,294 |     INFO | Request received from 172.16.254.1
+2026-02-25 07:00:12,395 |    ERROR | Request received from 192.168.1.42
+2026-02-25 07:00:12,495 |  WARNING | Request received from 192.168.1.1
+2026-02-25 07:00:12,595 |     INFO | Permission denied: Access level 2
+2026-02-25 07:00:12,695 |    ERROR | Request received from 192.168.1.1
+2026-02-25 07:00:12,796 |  WARNING | Request received from 10.0.0.5
+2026-02-25 07:00:12,896 |     INFO | Request received from 192.168.1.1
+2026-02-25 07:00:12,996 |     INFO | Request received from 172.16.254.1
+2026-02-25 07:00:13,096 |     INFO | Request received from 192.168.1.1
+2026-02-25 07:00:13,197 |    ERROR | Database connection timeout
+2026-02-25 07:00:13,297 |    ERROR | Request received from 10.0.0.101
+2026-02-25 07:00:13,397 |  WARNING | Request received from 10.0.0.101
+2026-02-25 07:00:13,498 |  WARNING | Database connection timeout
+2026-02-25 07:00:13,598 |     INFO | Memory limit exceeded
+2026-02-25 07:00:13,698 |  WARNING | Request received from 192.168.1.42
+2026-02-25 07:00:13,799 |  WARNING | Memory limit exceeded
+2026-02-25 07:00:13,899 |     INFO | Request received from 192.168.1.1
+2026-02-25 07:00:13,999 |     INFO | Request received from 192.168.1.42
+2026-02-25 07:00:14,099 |     INFO | Request received from 192.168.1.1
